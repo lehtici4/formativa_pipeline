@@ -1,2 +1,2 @@
-fastapi[standard]
-python-json-logger
+fastapi[standard]==0.135.2
+python-json-logger>=3.1
